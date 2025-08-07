@@ -1,0 +1,14 @@
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\bin\Debug\net9.0\RentalCarSystem.exe
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\bin\Debug\net9.0\RentalCarSystem.deps.json
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\bin\Debug\net9.0\RentalCarSystem.runtimeconfig.json
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\bin\Debug\net9.0\RentalCarSystem.dll
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\bin\Debug\net9.0\RentalCarSystem.pdb
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.AssemblyInfoInputs.cache
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.AssemblyInfo.cs
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.csproj.CoreCompileInputs.cache
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.dll
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\refint\RentalCarSystem.dll
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.pdb
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\RentalCarSystem.genruntimeconfig.cache
+C:\Users\hekit\RiderProjects\RentalCarSystem\RentalCarSystem\obj\Debug\net9.0\ref\RentalCarSystem.dll
